@@ -19,11 +19,10 @@ java -jar target/hangman.jar
 
 ## Files
 
-<<<<<<< HEAD
 - `Game.java` - Core game logic and word management
 - `GameState.java` - Game state enum (PLAYING, WON, LOST)
 - `HangmanGame.java` - Command-line interface and game loop
-=======
+
 ### Using the Executable JAR
 
 ```bash
@@ -45,7 +44,6 @@ mvn exec:java -Dexec.mainClass="com.hangman.HangmanGame"
 5. You have 6 attempts to guess the word
 6. Win by guessing all letters, or lose if attempts run out
 7. Choose to play again or exit
-
 
 ## POM Configuration
 
@@ -88,4 +86,3 @@ Game UI and flow control:
 - The game is case-insensitive
 - The word list is hardcoded; can be modified in `Game.java`
 - Console output uses Unicode box-drawing characters (may not display correctly on all terminals)
->>>>>>> fcf024a6ecaae2a55d8324f5da95c873dd266266
