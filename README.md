@@ -46,25 +46,6 @@ mvn exec:java -Dexec.mainClass="com.hangman.HangmanGame"
 6. Win by guessing all letters, or lose if attempts run out
 7. Choose to play again or exit
 
-## Game Example
-
-```
-╔═════════════════════════════╗
-║    Welcome to HANGMAN! 🎮   ║
-╚═════════════════════════════╝
-
-Guess the word by suggesting letters.
-You have 6 attempts to guess the word.
-Let's begin!
-
-┌─────────────────────────────┐
-│ Word: _ _ _ _               │
-│ Attempts: 7/7               │
-│ Guessed: None               │
-└─────────────────────────────┘
-Enter a letter: a
-✓ Good guess!
-```
 
 ## POM Configuration
 
@@ -101,59 +82,6 @@ Game UI and flow control:
 - User input handling
 - Status display
 - Formatted output with ASCII boxes
-
-## Compilation Details
-
-```
-Java Source: Java 11
-Target Version: Java 11
-Encoding: UTF-8
-```
-
-## Troubleshooting
-
-### "Main-Class not found" error
-Make sure the JAR was built with the correct configuration. Verify:
-```bash
-jar xf target/hangman.jar META-INF/MANIFEST.MF
-cat META-INF/MANIFEST.MF
-```
-Should show: `Main-Class: com.hangman.HangmanGame`
-
-### JAR not executable
-Ensure Java 11+ is installed and on your PATH:
-```bash
-java -version
-```
-
-## Project Dependencies
-
-- **JUnit 4.13.2**: For unit testing (test scope)
-
-## Version
-
-Version: 1.0.0
-Latest Build: February 5, 2026
-
-## Author
-
-Created as a Maven Java Game Project
-
-## License
-
-This project is open source and available for personal use.
-
-## Future Enhancements
-
-Possible improvements for future versions:
-- Difficulty levels (easy/medium/hard)
-- Leaderboard with high scores
-- Categories of words
-- Hints system
-- Multiplayer support
-- GUI-based version
-- Word database loading from file
-- Statistics and game history
 
 ## Notes
 
