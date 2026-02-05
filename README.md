@@ -54,7 +54,7 @@ Let's begin!
 
 ┌─────────────────────────────┐
 │ Word: _ _ _ _               │
-│ Attempts: 6/6               │
+│ Attempts: 7/7               │
 │ Guessed: None               │
 └─────────────────────────────┘
 Enter a letter: a
